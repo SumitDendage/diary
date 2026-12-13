@@ -2,6 +2,15 @@
 
 A private, offline-first diary and self-growth journal in a single HTML file. No sign-up, no server: everything is stored in your browser's `localStorage`, behind a PIN lock screen.
 
+<!-- live:start -->
+[![Live demo](https://img.shields.io/badge/Live%20demo-sumitdendage--lumiere--diary.netlify.app-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://sumitdendage-lumiere-diary.netlify.app)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+**Live demo: [sumitdendage-lumiere-diary.netlify.app](https://sumitdendage-lumiere-diary.netlify.app)**
+
+[![Screenshot of the live site](docs/screenshot.jpg)](https://sumitdendage-lumiere-diary.netlify.app)
+<!-- live:end -->
+
 ![HTML5](https://img.shields.io/badge/HTML5-single%20file-E34F26?logo=html5&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-vanilla-F7DF1E?logo=javascript&logoColor=black)
 ![Chart.js](https://img.shields.io/badge/Chart.js-4-FF6384?logo=chartdotjs&logoColor=white)
@@ -24,7 +33,7 @@ Also: global search, settings (name and PIN), and a one-click **JSON export** fo
 
 ## Use it
 
-Open `index.html` in any modern browser — that's it. The default PIN is **1234**; change it under Settings.
+Use the [live version](https://sumitdendage-lumiere-diary.netlify.app), or download `index.html` and open it in any modern browser — that's it. The default PIN is **1234**; change it under Settings.
 
 Because data lives in the browser's local storage, it stays on your device. Export regularly if you switch browsers or clear site data.
 
